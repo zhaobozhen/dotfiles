@@ -1,0 +1,22 @@
+.DS_Store
+*~
+
+# Local private shell values.
+dotfiles/.config/shell/private.sh
+dotfiles/.config/git/user.gitconfig
+
+# Backups produced by install.sh if the repository is used as HOME by mistake.
+.dotfiles-backup/
+
+# Common secret/cache directories that should not be vendored here.
+.ssh/
+.gnupg/
+.npm/
+.cache/
+.gradle/
+.m2/
+.pub-cache/
+.cargo/
+.config/gh/
+.config/configstore/
+.config/github-copilot/
